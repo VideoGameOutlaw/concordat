@@ -39,7 +39,7 @@ build/concordat index library.idx library.jsonl --trigrams
 build/concordat search library.idx 'storm AND "tide gauge"~4' --highlight body
 build/concordat search library.idx 'harbuor~1 AND year:[1800 TO 1850]' --sort year:desc
 build/concordat search library.idx 'bell tower' --hybrid 'haschild(stars:5) AND bell'
-build/concordat explain library.idx 'tide moon' b000042
+build/concordat explain library.idx 'tide moon' b000694
 build/concordat aggregate library.idx '{"by":{"terms":{"field":"subject"},"aggs":{"y":{"percentiles":{"field":"year"}}}}}'
 build/concordat suggest library.idx body harbuor --correct
 build/concordat generate --docs 3000 --notes --judgements 40 > judged.jsonl
